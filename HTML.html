@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+
+ <!-- Metadatos -->
+
+    <meta charset="utf-8">
+    <meta name="author" content="Josue Villarreal Saavedra">
+    <meta name="description" content="Portafolio personal de Josué Villarreal Saavedra, estudiante de Ingeniería en Computación.">
+    <meta name="keywords" content="HTML, CSS, Python, C++, .NET, Sistemas, Programación, DevOps">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+
+    <!-- CSS propio -->
+    <link href="styles.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+    <!-- Página -->
+    <title>Portafolio de Josué Villarreal</title>
+    <link rel="icon" type="image/x-icon" href="./imagenes/icon.png">
+  </head>
+
+  <body>
+    <!--         Navbar           -->
+    <nav class="navbar navbar-expand-md navbar-custom">
+      <div class="container-fluid">
+
+        <!-- Botón móvil -->
+        <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-toggler">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Contenido del menú -->
+        <div class="collapse navbar-collapse" id="navbar-toggler">
+          <a class="navbar-brand" href="#">
+            <img src="imagenes/logo.png" width="80" alt="Logo del portafolio">
+          </a>
+
+          <ul class="navbar-nav ms-auto d-flex align-items-center">
+            <li class="nav-item"><a class="nav-link navlink-custom active" href="#sobre-mi">Sobre mí</a></li>
+            <li class="nav-item"><a class="nav-link navlink-custom" href="#proyectos">Proyectos</a></li>
+            <li class="nav-item"><a class="nav-link navlink-custom" href="#testimonios">Testimonios</a></li>
+            <li class="nav-item"><a class="nav-link navlink-custom" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+  <!-- Sección Hero -->
+
+<div class="hero-principal d-flex flex-column justify-content-between align-items-center">
+  
+  <div class="hero-imagen-contenedor">
+    <img class="hero-imagen-desarrollador" src="./imagenes/foto-josue.jpg" alt="Foto de Josué Villarreal">
+  </div>
+
+  <h1>Hola, soy Josué Villarreal Saavedra</h1>
+  <h2>Estudiante de Ingeniería en Computación · Programación · Sistemas</h2>
+</div>
+
+
+
+    <!--          Sobre mí         -->
+
+    <section id="sobre-mi" class="sobre-mi seccion-oscura">
+      <div class="contenedor">
+        <h2 class="seccion-titulo">Sobre mí</h2>
+        <p class="seccion-texto">
+          Soy estudiante de la Universidad Politécnica Internacional en Ingeniería en Computación.
+          Me apasiona la programación, el desarrollo de sistemas, la arquitectura de software y el diseño de soluciones.
+          Trabajo con Python, C++, Java, .NET y disfruto aprender sobre DevOps, Docker, bases de datos y sistemas distribuidos.
+          También tengo un fuerte interés artístico, integrando creatividad, análisis y tecnología.
+        </p>
+      </div>
+    </section>
+
+    <!--        Experiencia        -->
+
+    <section class="experiencia seccion-clara">
+      <div class="container text-center">
+        <div class="row">
+
+          <!-- Programación -->
+          <div class="columna col-12 col-md-4">
+            <i class="bi bi-code-slash icono-exp"></i>
+            <p class="experiencia-titulo">Programación</p>
+            <p>Proyectos en Python, C++, .NET, estructuras de datos, algoritmos, lógica y aplicaciones por capas.</p>
+            <div class="badges-contenedor">
+              <span class="badge badge-custom">Python</span>
+              <span class="badge badge-custom">C++</span>
+              <span class="badge badge-custom">.NET</span>
+              <span class="badge badge-custom">Java</span>
+            </div>
+          </div>
+
+          <!-- Aprendizaje -->
+          <div class="columna col-12 col-md-4">
+            <i class="bi bi-journal-code icono-exp"></i>
+            <p class="experiencia-titulo">Aprendizaje</p>
+            <p>En constante formación en DevOps, Docker, algoritmos, proyectos académicos y arquitectura de software.</p>
+            <div class="badges-contenedor">
+              <span class="badge badge-custom">DevOps</span>
+              <span class="badge badge-custom">Sistemas</span>
+              <span class="badge badge-custom">Investigación</span>
+            </div>
+          </div>
+
+          <!-- Estudiante -->
+          <div class="columna col-12 col-md-4">
+            <i class="bi bi-mortarboard icono-exp"></i>
+            <p class="experiencia-titulo">Estudiante Universitario</p>
+            <p>Formación en ingeniería, análisis, programación, redes, bases de datos y desarrollo académico.</p>
+            <div class="badges-contenedor">
+              <span class="badge badge-custom">UPI</span>
+              <span class="badge badge-custom">Computación</span>
+              <span class="badge badge-custom">Análisis</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!--         Proyectos         -->
+            
+    <section id="proyectos" class="proyectos-recientes seccion-clara d-flex flex-column">
+      <h2 class="seccion-titulo">Mis proyectos recientes</h2>
+      <h3 class="seccion-descripcion">Algunos de mis desarrollos...</h3>
+
+      <div class="container text-center proyectos-contenedor">
+        <div class="row">
+
+          <!-- Proyecto 1 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="proyecto tarjeta-proyecto">
+              <img src="./imagenes/proyecto1.png" alt="Proyecto 1">
+              <div class="overlay">
+                <p>Sistema de Tareas (C++)</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Proyecto 2 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="proyecto tarjeta-proyecto">
+              <img src="./imagenes/proyecto2.png" alt="Proyecto 2">
+              <div class="overlay">
+                <p>Mercadito Móvil (.NET)</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Proyecto 3 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="proyecto tarjeta-proyecto">
+              <img src="./imagenes/proyecto3.png" alt="Proyecto 3">
+              <div class="overlay">
+                <p>Simulador de Biblioteca</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <a href="https://github.com/josv-sys/MercaditoMovil" target="_blank">
+        <button type="button" class="btn btn-custom">
+          Ver más proyectos
+          <i class="bi bi-arrow-right-circle-fill"></i>
+        </button>
+      </a>
+    </section>
+
+    <!-- Artículos -->
+
+    <section class="articulos justify-content-start">
+      <h2 class="seccion-titulo texto-negro">Artículos y Recursos</h2>
+      <div class="card">
+        <div class="card-header">Aprendizaje continuo</div>
+
+        <ul class="list-group list-group-flush">
+          <!-- Python -->
+          <a href="https://docs.python.org/es/3/tutorial/" target="_blank" rel="noopener noreferrer">
+            <li class="list-group-item">
+              Tutorial oficial de Python 3 (documentación en español)
+            </li>
+          </a>
+
+          <a href="https://developers.google.com/edu/python/introduction?hl=es-419" target="_blank" rel="noopener noreferrer">
+            <li class="list-group-item">
+              Introducción a Python (curso de Google)
+            </li>
+          </a>
+
+          <!-- C / C++ -->
+          <a href="https://tecnologia.euroinnova.com/guia-de-c-plus-plus" target="_blank" rel="noopener noreferrer">
+            <li class="list-group-item">
+              Guía de C++ para principiantes: conceptos básicos y sintaxis
+            </li>
+          </a>
+
+          <!-- Docker / DevOps -->
+          <a href="https://learn.microsoft.com/es-es/dotnet/architecture/microservices/container-docker-introduction/" target="_blank" rel="noopener noreferrer">
+            <li class="list-group-item">
+              Introducción a contenedores y Docker (.NET y microservicios)
+            </li>
+          </a>
+
+          <a href="https://www.redhat.com/es/topics/containers" target="_blank" rel="noopener noreferrer">
+            <li class="list-group-item">
+              Contenedores y su importancia en DevOps (Red Hat)
+            </li>
+          </a>
+        </ul>
+      </div>
+    </section>
+
+
+    <!--        Testimonios        -->
+
+    <section id="testimonios" class="testimonios seccion-clara">
+      <h2 class="seccion-titulo">Testimonios</h2>
+      <h3 class="seccion-descripcion">Opiniones de compañeros y profesores</h3>
+
+      <div id="testimonios-carrusel" class="carousel carousel-dark slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <!-- Testimonio 1 -->
+          <div class="carousel-item active">
+            <div class="container">
+              <img class="testimonio-imagen rounded-circle" src="imagenes/cliente1.jpg" alt="Cliente 1">
+              <p class="testimonio-texto">Josué destaca por su esfuerzo, constancia y capacidad para resolver problemas técnicos complejos.</p>
+              <div class="testimonio-info">
+                <p class="cliente">Estudiante UPI</p>
+                <p class="cargo">Compañero de carrera</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonio 2 -->
+          <div class="carousel-item">
+            <div class="container">
+              <img class="testimonio-imagen rounded-circle" src="imagenes/cliente2.jpg" alt="Cliente 2">
+              <p class="testimonio-texto">Su crecimiento en programación ha sido notable, especialmente en C++, Python y .NET.</p>
+              <div class="testimonio-info">
+                <p class="cliente">Profesor</p>
+                <p class="cargo">Docente universitario</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Controles -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonios-carrusel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonios-carrusel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+    </section>
+
+    <!--          Contacto         -->
+
+    <section id="contacto" class="contacto seccion-oscura">
+      <div class="container">
+        <div class="container text-center rectangulo d-flex justify-content-evenly">
+          <div class="row">
+            <div class="col-12 col-md-4 seccion-titulo">¡Hablemos!</div>
+            <div class="col-12 col-md-4 descripcion">
+              Si deseas contactarme para hablar de proyectos, estudios o colaborar, estoy disponible.
+            </div>
+            <div class="col-12 col-md-4">
+              <a href="mailto:josue.villarreal@micorreo.com">
+                <button type="button" class="btn btn-custom">
+                  Contacto <i class="bi bi-envelope-check-fill"></i>
+                </button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!--           Footer          -->
+
+    <footer class="seccion-footer d-flex flex-column align-items-center justify-content-center">
+      <img class="footer-logo" src="imagenes/logo.png" alt="Logo">
+      <p class="footer-texto text-center">Aprendiendo y creando cada día.</p>
+
+      <div class="iconos-redes-sociales d-flex flex-wrap align-items-center justify-content-center">
+        <a href="https://github.com/josv-sys/MercaditoMovil" target="_blank"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/" target="_blank"><i class="bi bi-linkedin"></i></a>
+        <a href="mailto:josue.villarreal@micorreo.com"><i class="bi bi-envelope"></i></a>
+      </div>
+
+      <div class="derechos-de-autor">Creado por Josué Villarreal © 2025</div>
+    </footer>
+
+    <!-- Scripts de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  </body>
+</html>
